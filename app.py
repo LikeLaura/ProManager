@@ -1,6 +1,6 @@
 demandes = [] 
 prochain_id = 1 
- 
+titre = "" 
  
 def ajouter_demande(): 
     global prochain_id 
@@ -52,7 +52,8 @@ def menu():
         print("\n=== ProManager — V0 ===") 
         print("1. Ajouter une demande") 
         print("2. Afficher les demandes") 
-        print("3. Rechercher par identifiant") 
+        print("3. Rechercher par identifiant")
+        print("4. Supprimer une demande")  
         print("0. Quitter") 
         choix = input("Votre choix : ").strip() 
  
@@ -62,6 +63,8 @@ def menu():
             afficher_demandes() 
         elif choix == "3": 
             rechercher_demande() 
+        elif choix == "4": 
+            supprimer_demande()     
         elif choix == "0": 
             print("Fin de ProManager. À bientôt !") 
             break 
